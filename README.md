@@ -99,4 +99,4 @@ This project generates **review suggestions**, not verified customer experiences
 
 **Mirza Mudassir**
 
-Built as a lightweight tool for generating personalized review drafts from customer feedback.
+Built as a lightweight tool for generating personalized review drafts from customer feedback, do enjoy!!
